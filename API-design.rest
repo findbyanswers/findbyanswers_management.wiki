@@ -117,6 +117,22 @@ Response (example)::
     }
 
 
+Get questions
+-------------
+
+f - filter (popular, new, relevant, etc)
+
+l - limit
+
+o - offset
+
+    GET /api/v1/question/?f=popular&l=10&o=0
+
+Response body::
+
+    [{"id": question identifier integer, "question": "What is your favorite color?"}, {...}, {...}, ...]
+
+
 Suggest question
 ----------------
 
@@ -220,8 +236,8 @@ Response body::
     [{"id": conversation id, "last_message_datetime": datetime of last message, "user_id": partner user id}, {...}, {...}, ...]
 
 
-Get conversion messages
------------------------
+Get chat message
+----------------
 
 l - limit (backward)
 
