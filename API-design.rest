@@ -134,23 +134,6 @@ Response (example)::
 Answers
 =======
 
-Suggest (read) answers
-----------------------
-
-This API method should also be used to read all answers for question.
-
-q - query
-
-l - limit
-
-o - offset
-
-    GET /api/v1/question/{id}/answer/?q=text&l=10&o=0
-
-Response (example)::
-
-    [{"id": answer identifier integer, "answer": "Green", "count": number of answers, "percent": percent of answers}, {...}, {...}, ...]
-
 Answer question with new answer
 -------------------------------
 
@@ -177,3 +160,75 @@ Request body::
     {
       "question": "What is your favorite color?"
     }
+
+
+Suggest (read) answers
+----------------------
+
+This API method should also be used to read all answers for question.
+
+q - query
+
+l - limit
+
+o - offset
+
+    GET /api/v1/question/{id}/answer/?q=text&l=10&o=0
+
+Response (example)::
+
+    [{"id": answer identifier integer, "answer": "Green", "count": number of answers, "percent": percent of answers}, {...}, {...}, ...]
+
+Chat
+====
+
+Send message to user
+--------------------
+
+    POST /api/v1/user/{id}/message/
+
+Request body::
+
+    {
+      "message": "message text"
+    }
+
+
+Delete message
+--------------------
+
+    DELETE /api/v1/user/{id}/message/{id}/
+
+
+Delete chat
+-----------
+
+    DELETE /api/v1/user/{id}/chat/{id}
+
+
+Get chat
+--------
+
+l - limit (backward)
+
+o - offset (backward)
+
+    GET /api/v1/user/{id}/conversation/&o=0&l=10
+
+Response body::
+
+    [{"id": conversation id, "last_message_datetime": datetime of message, "user_id": partner user id}, {...}, {...}, ...]
+
+
+Get conversion messages
+-----------------------
+
+l - limit (backward)
+
+o - offset (backward)
+
+    GET /api/v1/user/{id}/message/&o=0&l=10
+
+Response body::
+
+    [{"id": message id, "datetime": datetime of message, "message": "message text", "sender_id": sender user id}, {...}, {...}, ...]
