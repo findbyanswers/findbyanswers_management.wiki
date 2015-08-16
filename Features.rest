@@ -1,0 +1,5 @@
+* User may use "Find by Answers" anonymously (no email or phone number is required to register, a user identifier is generated instead)
+* User may ask new questions
+* User may answer other questions by choosing answers from suggest or typing new answer that has never been answered
+* User can find people who answered questions in similar way
+* User is suggested to answer unanswered questions (with several relevance criteria)
