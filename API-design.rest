@@ -115,6 +115,38 @@ o - offset
 
     GET /api/v1/user/?f=similar&l=10&o=0
 
-Response (example)::
+Response body::
 
-    [{"id": "user identifier", "all_answered_question": [question id, ...], "answered_questions_union": [question id, ...], "identically_answered_questions": [question id, ...]}, {...}, {...}, ...]
+    {
+      "users_total": integer,
+      "users": [{"id": "user identifier", "all_answered_question": [question id, ...], "answered_questions_union": [question id, ...], "identically_answered_questions": [question id, ...]}, {...}, {...}, ...]
+    }
+
+Get particular users
+====================
+
+f - filter
+
+l - limit
+
+o - offset
+
+    GET /api/v1/user/?f=particular&qa[]=q_id1,a_id1&qa[]=q_id2,a_id2&l=10&o=0
+
+Response body::
+
+    {
+      "users_total": integer,
+      "users": [{"id": "user identifier", "all_answered_question": [question id, ...], "answered_questions_union": [question id, ...], "identically_answered_questions": [question id, ...]}, {...}, {...}, ...]
+    }
+
+Get user by id
+===============
+
+    GET /api/v1/user/{id}/
+
+Response body::
+
+    {
+      {"id": "user identifier", "all_answered_question": [question id, ...], "answered_questions_union": [question id, ...], "identically_answered_questions": [question id, ...]
+    }
