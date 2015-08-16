@@ -229,7 +229,7 @@ l - limit (backward)
 
 o - offset (backward)
 
-    GET /api/v1/user/{id}/conversation/&o=0&l=10
+    GET /api/v1/user/{id}/chat/?o=0&l=10
 
 Response body::
 
@@ -243,7 +243,7 @@ l - limit (backward)
 
 o - offset (backward)
 
-    GET /api/v1/user/{id}/message/&o=0&l=10
+    GET /api/v1/user/{id}/message/?o=0&l=10
 
 Response body::
 
