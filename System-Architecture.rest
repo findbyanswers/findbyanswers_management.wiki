@@ -3,7 +3,26 @@ Technology stack
 
 Back-end
 --------
-* `Python 2.7.x <https://docs.python.org/2.7/>`_ (preferably `Python 3.4.x <https://docs.python.org/3.4/>`_ code for easier migration later)
+* `Python 2.7.x <https://docs.python.org/2.7/>`_ (preferably `Python 3.4.x <https://docs.python.org/3.4/>`_-compatible code for easier migration later)
+* `Django 1.8.3 or later <https://www.djangoproject.com/>`_
+* `Django REST Framework 3.2.2 or later <http://www.django-rest-framework.org/>`_
 
 Mobile Clients
 --------------
+
+Android
+^^^^^^^
+
+* Java
+* Android SDK
+* Android Studio
+
+iOS
+^^^
+
+* TBD
+
+General
+^^^^^^^
+
+* PhoneGap or a better alternative
