@@ -3,6 +3,20 @@ This page represents API design. Actual API documentation should be generated fr
 Users
 =====
 
+Create (register) user
+----------------------
+
+    POST /api/v1/user/
+
+Response body::
+
+    {
+      "user_id": "32 characters uniquely generated user id",
+      "password": "32 characters uniquely generated password",
+      "token": "token that is used for consecutive calls"
+    }
+
+
 Login / get API authentication tokens
 -------------------------------------
 
@@ -123,7 +137,7 @@ Answers
 Suggest (read) answers
 ----------------------
 
-This API may also be used to read all answers for question.
+This API method should also be used to read all answers for question.
 
 q - query
 
