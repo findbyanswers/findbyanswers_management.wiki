@@ -1,6 +1,11 @@
 Technology stack
 ================
 
+General
+-------
+
+* `HTTP RESTful API <http://www.restapitutorial.com/>`_
+
 Back-end
 --------
 * `Python 2.7.x <https://docs.python.org/2.7/>`_ (preferably `Python 3.4.x <https://docs.python.org/3.4/>`_-compatible code for easier migration later)
