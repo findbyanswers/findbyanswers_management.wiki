@@ -16,3 +16,4 @@ List of wiki pages:
 
 * `Features  <https://github.com/findbyanswers/findbyanswers_management/wiki/Features>`_
 * `System Architecture <https://github.com/findbyanswers/findbyanswers_management/wiki/System-Architecture>`_ \# TODO(dmu) MEDIUM: Use relative link
+* `API design <https://github.com/findbyanswers/findbyanswers_management/wiki/API-design>`_
