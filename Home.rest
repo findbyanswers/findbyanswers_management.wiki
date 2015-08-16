@@ -1,0 +1,12 @@
+Welcome to Find by Answers project official wiki home.
+
+List of Find by Answers resources:
+* `findbyanswers.com <http://findbyanswers.com>`_
+* `Official wiki <https://github.com/findbyanswers/findbyanswers_management/wiki>`_
+* `Collaborative wiki <https://github.com/findbyanswers/findbyanswers_wiki/wiki>`_.
+* `Slack chat <https://findbyanswers.slack.com/>`_
+* `Twitter <https://twitter.com/findbyanswers>`_
+* `Blog <https://findbyanswers.wordpress.com/>`_
+* `Facebook page <https://www.facebook.com/findbyanswers>`_
+* `Facebook group <https://www.facebook.com/groups/findbyanswers/>`_
+* `Website repository <https://github.com/findbyanswers/findbyanswers.github.io>`_
