@@ -29,17 +29,88 @@ Response (example)::
 
     [{"id": question identifier integer, "question": "What is your favorite color?"}, {...}, {...}, ...]
 
-Suggest answer
-==============
+Suggest (read) answers
+======================
 
-q_id - question identifier integer
+This API may also be used to read all answers for question.
 
 q - query
 
 l - limit
 
-    GET /api/v1/question/?q_id=id&q=text&l=10
+o - offset
+
+    GET /api/v1/question/{id}/answer/?q=text&l=10&o=0
 
 Response (example)::
 
-    [{"id": answer identifier integer, "answer": "Green"}, {...}, {...}, ...]
+    [{"id": answer identifier integer, "answer": "Green", "count": number of answers, "percent": percent of answers}, {...}, {...}, ...]
+
+Create question
+===============
+
+    POST /api/v1/question/
+
+Request body::
+
+    {
+      "question": "What is your favorite color?"
+    }
+
+Response body::
+
+    {"id": "question identifier integer"}
+
+
+Answer question with new answer
+===============================
+
+    POST /api/v1/question/{id}/answer/
+
+Request body::
+
+    {
+      "answer": "Green"
+    }
+
+Answer question with suggest
+============================
+
+    POST /api/v1/question/{id}/answer/{id}/
+
+Request body::
+
+    {
+      "question": "What is your favorite color?"
+    }
+
+
+Get question information
+========================
+
+    GET /api/v1/question/{id}/
+
+Response (example)::
+
+    {
+      "id": question identifier integer,
+      "question": "What is your favorite color?",
+      "answered_count": total number of answered users,
+      "answers_total": number of different answers,
+    }
+
+Get similar users
+=================
+
+f - filter
+
+l - limit
+
+o - offset
+
+
+    GET /api/v1/user/?f=similar&l=10&o=0
+
+Response (example)::
+
+    [{"id": "user identifier", "all_answered_question": [question id, ...], "answered_questions_union": [question id, ...], "identically_answered_questions": [question id, ...]}, {...}, {...}, ...]
