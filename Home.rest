@@ -14,4 +14,4 @@ List of Find by Answers resources:
 
 List of wiki pages:
 
-* `System Architecture`_
+* `System Architecture <https://github.com/findbyanswers/findbyanswers_management/wiki/System-Architecture>`_ \# TODO(dmu) MEDIUM: Use relative link
