@@ -11,3 +11,7 @@ List of Find by Answers resources:
 * `Facebook page <https://www.facebook.com/findbyanswers>`_
 * `Facebook group <https://www.facebook.com/groups/findbyanswers/>`_
 * `Website repository <https://github.com/findbyanswers/findbyanswers.github.io>`_
+
+List of wiki pages:
+
+* `System Architecture`_
