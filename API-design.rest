@@ -73,6 +73,11 @@ Request body::
       "answer": "Green"
     }
 
+Response body::
+
+    {"id": "answer identifier integer"}
+
+
 Answer question with suggest
 ============================
 
@@ -107,7 +112,6 @@ f - filter
 l - limit
 
 o - offset
-
 
     GET /api/v1/user/?f=similar&l=10&o=0
 
