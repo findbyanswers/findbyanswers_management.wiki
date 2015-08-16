@@ -217,7 +217,7 @@ o - offset (backward)
 
 Response body::
 
-    [{"id": conversation id, "last_message_datetime": datetime of message, "user_id": partner user id}, {...}, {...}, ...]
+    [{"id": conversation id, "last_message_datetime": datetime of last message, "user_id": partner user id}, {...}, {...}, ...]
 
 
 Get conversion messages
