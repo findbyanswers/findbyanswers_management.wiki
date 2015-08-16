@@ -5,6 +5,7 @@ General
 -------
 
 * `HTTP RESTful API <http://www.restapitutorial.com/>`_
+* Authentication method should be chosen from OAuth 1.0a, OAuth 2 and JWT
 
 Back-end
 --------
