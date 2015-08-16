@@ -1,0 +1,30 @@
+This page represents API design actual API documentation should be generated from source code.
+
+Login / get API authentication tokens
+=====================================
+
+    POST /api/v1/token/
+
+Request body::
+
+    {
+      "user_id": "32 characters uniquely generated user id",
+      "password": "32 characters uniquely generated password"
+    }
+
+Response body::
+
+    {"token": "token that is used for consecutive calls"}
+
+Suggest question
+================
+
+q - query
+
+l - limit
+
+    GET /api/v1/question/?q=text&l=10
+
+Response (example)::
+
+    [{"id": question identifier, "question": "What is your favorite color?"}, {...}, {...}, ...]
