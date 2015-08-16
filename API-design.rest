@@ -1,4 +1,4 @@
-This page represents API design actual API documentation should be generated from source code.
+This page represents API design. Actual API documentation should be generated from source code.
 
 Login / get API authentication tokens
 =====================================
