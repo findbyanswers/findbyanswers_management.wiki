@@ -27,4 +27,19 @@ l - limit
 
 Response (example)::
 
-    [{"id": question identifier, "question": "What is your favorite color?"}, {...}, {...}, ...]
+    [{"id": question identifier integer, "question": "What is your favorite color?"}, {...}, {...}, ...]
+
+Suggest answer
+==============
+
+q_id - question identifier integer
+
+q - query
+
+l - limit
+
+    GET /api/v1/question/?q_id=id&q=text&l=10
+
+Response (example)::
+
+    [{"id": answer identifier integer, "answer": "Green"}, {...}, {...}, ...]
