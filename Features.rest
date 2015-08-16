@@ -6,7 +6,7 @@ Core features
 * User may answer questions by choosing answers from answer suggest or by typing new answer that has never been answered
 * User can find people who answered questions in similar way
 * User can find people who answered particular questions with particular answers
-* User may start chat if they found each other
+* User may chat if they found each other
 
 Extra features
 ==============
