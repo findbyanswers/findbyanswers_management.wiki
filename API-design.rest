@@ -1,7 +1,10 @@
 This page represents API design. Actual API documentation should be generated from source code.
 
+Users
+=====
+
 Login / get API authentication tokens
-=====================================
+-------------------------------------
 
     POST /api/v1/token/
 
@@ -16,96 +19,21 @@ Response body::
 
     {"token": "token that is used for consecutive calls"}
 
-Suggest question
-================
 
-q - query
+Get user by id
+--------------
 
-l - limit
-
-    GET /api/v1/question/?q=text&l=10
-
-Response (example)::
-
-    [{"id": question identifier integer, "question": "What is your favorite color?"}, {...}, {...}, ...]
-
-Suggest (read) answers
-======================
-
-This API may also be used to read all answers for question.
-
-q - query
-
-l - limit
-
-o - offset
-
-    GET /api/v1/question/{id}/answer/?q=text&l=10&o=0
-
-Response (example)::
-
-    [{"id": answer identifier integer, "answer": "Green", "count": number of answers, "percent": percent of answers}, {...}, {...}, ...]
-
-Create question
-===============
-
-    POST /api/v1/question/
-
-Request body::
-
-    {
-      "question": "What is your favorite color?"
-    }
+    GET /api/v1/user/{id}/
 
 Response body::
 
-    {"id": "question identifier integer"}
-
-
-Answer question with new answer
-===============================
-
-    POST /api/v1/question/{id}/answer/
-
-Request body::
-
     {
-      "answer": "Green"
+      {"id": "user identifier", "all_answered_question": [question id, ...], "answered_questions_union": [question id, ...], "identically_answered_questions": [question id, ...]
     }
 
-Response body::
-
-    {"id": "answer identifier integer"}
-
-
-Answer question with suggest
-============================
-
-    POST /api/v1/question/{id}/answer/{id}/
-
-Request body::
-
-    {
-      "question": "What is your favorite color?"
-    }
-
-
-Get question information
-========================
-
-    GET /api/v1/question/{id}/
-
-Response (example)::
-
-    {
-      "id": question identifier integer,
-      "question": "What is your favorite color?",
-      "answered_count": total number of answered users,
-      "answers_total": number of different answers,
-    }
 
 Get similar users
-=================
+-----------------
 
 f - filter
 
@@ -123,7 +51,7 @@ Response body::
     }
 
 Get particular users
-====================
+--------------------
 
 f - filter
 
@@ -140,13 +68,98 @@ Response body::
       "users": [{"id": "user identifier", "all_answered_question": [question id, ...], "answered_questions_union": [question id, ...], "identically_answered_questions": [question id, ...]}, {...}, {...}, ...]
     }
 
-Get user by id
-===============
 
-    GET /api/v1/user/{id}/
+Questions
+=========
+
+Create question
+---------------
+
+    POST /api/v1/question/
+
+Request body::
+
+    {
+      "question": "What is your favorite color?"
+    }
 
 Response body::
 
+    {"id": "question identifier integer"}
+
+
+Get question information
+------------------------
+
+    GET /api/v1/question/{id}/
+
+Response (example)::
+
     {
-      {"id": "user identifier", "all_answered_question": [question id, ...], "answered_questions_union": [question id, ...], "identically_answered_questions": [question id, ...]
+      "id": question identifier integer,
+      "question": "What is your favorite color?",
+      "answered_count": total number of answered users,
+      "answers_total": number of different answers,
+    }
+
+
+Suggest question
+----------------
+
+q - query
+
+l - limit
+
+    GET /api/v1/question/?q=text&l=10
+
+Response (example)::
+
+    [{"id": question identifier integer, "question": "What is your favorite color?"}, {...}, {...}, ...]
+
+
+Answers
+=======
+
+Suggest (read) answers
+----------------------
+
+This API may also be used to read all answers for question.
+
+q - query
+
+l - limit
+
+o - offset
+
+    GET /api/v1/question/{id}/answer/?q=text&l=10&o=0
+
+Response (example)::
+
+    [{"id": answer identifier integer, "answer": "Green", "count": number of answers, "percent": percent of answers}, {...}, {...}, ...]
+
+Answer question with new answer
+-------------------------------
+
+    POST /api/v1/question/{id}/answer/
+
+Request body::
+
+    {
+      "answer": "Green"
+    }
+
+Response body::
+
+    {"id": "answer identifier integer"}
+
+
+Answer question with suggest
+----------------------------
+
+    POST /api/v1/question/{id}/answer/{id}/
+
+Request body::
+
+    {
+      "question": "What is your favorite color?"
     }
